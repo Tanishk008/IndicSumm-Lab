@@ -1,0 +1,9 @@
+language,text,n,empty,share_lt5_tokens,tokens_mean,tokens_median,tokens_min,tokens_max,unigram_dup_share,trigram_repeat_share,share_with_repeated_trigram,max_identical_run,min_script_share
+Hindi,Human reference,300,0,0.0000,27.0633,27.0000,9,50,0.0891,0.0009,0.0200,2,NaN
+Hindi,Pretrained baseline,300,27,0.9300,2.2200,2.0000,0,9,0.0008,0.0000,0.0000,1,0.0000
+Hindi,Original fine-tuned (A),300,15,0.8833,2.7333,3.0000,0,14,0.0028,0.0000,0.0000,1,0.0000
+Hindi,Config B (recovered),300,0,0.0467,17.5933,12.5000,2,58,0.2460,0.1660,0.4100,39,1.0000
+Bengali,Human reference,300,0,0.0000,21.7800,21.0000,6,46,0.0244,0.0005,0.0100,2,NaN
+Bengali,Pretrained baseline,300,6,0.9867,1.6800,2.0000,0,5,0.0000,0.0000,0.0000,1,1.0000
+Bengali,Original fine-tuned (A),300,1,0.9667,1.9233,2.0000,0,9,0.0011,0.0000,0.0000,1,1.0000
+Bengali,Config B (recovered),300,0,0.0633,18.3900,17.0000,1,48,0.3228,0.2529,0.5833,10,1.0000

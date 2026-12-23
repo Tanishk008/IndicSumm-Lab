@@ -1,0 +1,28 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs, temp files & Streamlit secrets
+*.log
+*.tmp
+.streamlit/secrets.toml
+nsm_dashboard/.streamlit/secrets.toml
+nsm_dashboard/docs/server.log
+
+# Large model weights & checkpoints (not used by the dashboard)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.gguf

@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "page": 6,
+    "title": "Mean ROUGE F1 by model, metric and language",
+    "path": "nsm_dashboard/assets/paper_figure_1.jpeg",
+    "provenance": "Original embedded image extracted from PDF"
+  },
+  {
+    "number": 2,
+    "page": 7,
+    "title": "Mean BERTScore precision, recall and F1",
+    "path": "nsm_dashboard/assets/paper_figure_2.jpeg",
+    "provenance": "Original embedded image extracted from PDF"
+  },
+  {
+    "number": 3,
+    "page": 7,
+    "title": "Paired bootstrap: Qwen minus Gemma",
+    "path": "results/figure3_paired_bootstrap_differences.png",
+    "provenance": "Original repository PNG"
+  },
+  {
+    "number": 4,
+    "page": 8,
+    "title": "Per-article wins and metric disagreement",
+    "path": "figure4_per_article_wins.png",
+    "provenance": "Original repository PNG"
+  },
+  {
+    "number": 5,
+    "page": 9,
+    "title": "Summary length distributions",
+    "path": "figure5_summary_length_boxplots.png",
+    "provenance": "Original repository PNG"
+  },
+  {
+    "number": 6,
+    "page": 9,
+    "title": "Mean length relative to reference",
+    "path": "nsm_dashboard/assets/paper_figure_6.jpeg",
+    "provenance": "Original embedded image extracted from PDF"
+  },
+  {
+    "number": 7,
+    "page": 9,
+    "title": "Summary length histograms",
+    "path": "figure7_summary_length_histograms.png",
+    "provenance": "Original repository PNG"
+  },
+  {
+    "number": 8,
+    "page": 10,
+    "title": "Original Qwen finish reasons",
+    "path": "nsm_dashboard/assets/paper_figure_8.jpeg",
+    "provenance": "Original embedded image extracted from PDF"
+  }
+]

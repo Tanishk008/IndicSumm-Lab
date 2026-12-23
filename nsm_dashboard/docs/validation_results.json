@@ -1,0 +1,348 @@
+{
+  "validated_at_utc": "2026-12-23T16:13:10.246795+00:00",
+  "research_root": "/Users/tanishkgupta/Desktop/nlp ese ui",
+  "checks": [
+    {
+      "Check": "Paper sample",
+      "Result": "PASS",
+      "Evidence": "200 Hindi + 200 Bengali; 400 unique language/id pairs"
+    },
+    {
+      "Check": "Complete article",
+      "Result": "PASS",
+      "Evidence": "400 nonempty original values"
+    },
+    {
+      "Check": "Complete human_summary",
+      "Result": "PASS",
+      "Evidence": "400 nonempty original values"
+    },
+    {
+      "Check": "Distinct source articles",
+      "Result": "PASS",
+      "Evidence": "No duplicated full article text in the sampled 400 records"
+    },
+    {
+      "Check": "Distinct source URLs",
+      "Result": "PASS",
+      "Evidence": "No duplicated nonempty source URLs in the paper sample"
+    },
+    {
+      "Check": "Gemma saved outputs",
+      "Result": "PASS",
+      "Evidence": "400 successful nonempty checkpoint summaries"
+    },
+    {
+      "Check": "Qwen saved outputs",
+      "Result": "PASS",
+      "Evidence": "400 successful nonempty checkpoint summaries"
+    },
+    {
+      "Check": "Evaluation scores",
+      "Result": "PASS",
+      "Evidence": "4,800 paired metric values present, finite and within [0, 1]"
+    },
+    {
+      "Check": "Gemma metric provenance",
+      "Result": "PASS",
+      "Evidence": "Paired comparison matches original per-example evaluation"
+    },
+    {
+      "Check": "Qwen metric provenance",
+      "Result": "PASS",
+      "Evidence": "Paired comparison matches original per-example evaluation"
+    },
+    {
+      "Check": "Reference word counts",
+      "Result": "PASS",
+      "Evidence": "Authoritative consistent CSV matches NFC + whitespace splitting"
+    },
+    {
+      "Check": "Gemma word counts",
+      "Result": "PASS",
+      "Evidence": "Authoritative consistent CSV matches NFC + whitespace splitting"
+    },
+    {
+      "Check": "Qwen word counts",
+      "Result": "PASS",
+      "Evidence": "Authoritative consistent CSV matches NFC + whitespace splitting"
+    },
+    {
+      "Check": "Aggregate rows",
+      "Result": "PASS",
+      "Evidence": "One row per language/model"
+    },
+    {
+      "Check": "Aggregate identity Bengali/gemma",
+      "Result": "PASS",
+      "Evidence": "Known study language and model"
+    },
+    {
+      "Check": "Aggregate Bengali/gemma",
+      "Result": "PASS",
+      "Evidence": "n, full-precision means and sample standard deviations reconcile"
+    },
+    {
+      "Check": "Aggregate identity Bengali/qwen",
+      "Result": "PASS",
+      "Evidence": "Known study language and model"
+    },
+    {
+      "Check": "Aggregate Bengali/qwen",
+      "Result": "PASS",
+      "Evidence": "n, full-precision means and sample standard deviations reconcile"
+    },
+    {
+      "Check": "Aggregate identity Hindi/gemma",
+      "Result": "PASS",
+      "Evidence": "Known study language and model"
+    },
+    {
+      "Check": "Aggregate Hindi/gemma",
+      "Result": "PASS",
+      "Evidence": "n, full-precision means and sample standard deviations reconcile"
+    },
+    {
+      "Check": "Aggregate identity Hindi/qwen",
+      "Result": "PASS",
+      "Evidence": "Known study language and model"
+    },
+    {
+      "Check": "Aggregate Hindi/qwen",
+      "Result": "PASS",
+      "Evidence": "n, full-precision means and sample standard deviations reconcile"
+    },
+    {
+      "Check": "Hindi disagreements",
+      "Result": "PASS",
+      "Evidence": "61/198 eligible; exact ties excluded"
+    },
+    {
+      "Check": "Hindi original Qwen finish reasons",
+      "Result": "PASS",
+      "Evidence": "182/200 length; remaining stop"
+    },
+    {
+      "Check": "Bengali disagreements",
+      "Result": "PASS",
+      "Evidence": "53/197 eligible; exact ties excluded"
+    },
+    {
+      "Check": "Bengali original Qwen finish reasons",
+      "Result": "PASS",
+      "Evidence": "193/200 length; remaining stop"
+    },
+    {
+      "Check": "Demonstration article",
+      "Result": "PASS",
+      "Evidence": "130912_guinnness_record_bulgarian_swim_sr"
+    },
+    {
+      "Check": "Bootstrap coverage",
+      "Result": "PASS",
+      "Evidence": "12 saved language/metric intervals"
+    },
+    {
+      "Check": "Bootstrap Bengali/ROUGE-1",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Bengali/ROUGE-2",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Bengali/ROUGE-L",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Bengali/BERTScore P",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Bengali/BERTScore R",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Bengali/BERTScore F1",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/ROUGE-1",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/ROUGE-2",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/ROUGE-L",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/BERTScore P",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/BERTScore R",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Bootstrap Hindi/BERTScore F1",
+      "Result": "PASS",
+      "Evidence": "Original 95% interval; Qwen-minus-Gemma mean reconciles"
+    },
+    {
+      "Check": "Disagreement CSV Bengali",
+      "Result": "PASS",
+      "Evidence": "Saved figure-4 counts and percentage reconcile"
+    },
+    {
+      "Check": "Disagreement CSV Hindi",
+      "Result": "PASS",
+      "Evidence": "Saved figure-4 counts and percentage reconcile"
+    },
+    {
+      "Check": "Wins Bengali/ROUGE-1",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Bengali/ROUGE-2",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Bengali/ROUGE-L",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Bengali/BERTScore F1",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Hindi/ROUGE-1",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Hindi/ROUGE-2",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Hindi/ROUGE-L",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    },
+    {
+      "Check": "Wins Hindi/BERTScore F1",
+      "Result": "PASS",
+      "Evidence": "Exact per-article comparisons reconcile"
+    }
+  ],
+  "warnings": [],
+  "original_files": {
+    "total": 81,
+    "unchanged": 81,
+    "changed": [],
+    "missing": []
+  },
+  "paper_articles": 400,
+  "summary_count": 800,
+  "word_count_means": {
+    "Bengali": {
+      "reference_words": 21.85,
+      "gemma_words": 60.24,
+      "qwen_words": 35.97
+    },
+    "Hindi": {
+      "reference_words": 27.46,
+      "gemma_words": 74.19,
+      "qwen_words": 53.125
+    }
+  },
+  "qwen_length_finishes": 375,
+  "mt5_held_out_rows": [
+    {
+      "split": "Held-out Test",
+      "language": "Hindi",
+      "model": "Pretrained baseline",
+      "n_examples": 300,
+      "rouge1": 0.0396,
+      "rouge2": 0.0042,
+      "rougel": 0.0371,
+      "empty_predictions": 27,
+      "association_label": "UNRESOLVED"
+    },
+    {
+      "split": "Held-out Test",
+      "language": "Hindi",
+      "model": "Original fine-tuned (A)",
+      "n_examples": 300,
+      "rouge1": 0.0495,
+      "rouge2": 0.0049,
+      "rougel": 0.0456,
+      "empty_predictions": 15,
+      "association_label": "UNRESOLVED"
+    },
+    {
+      "split": "Held-out Test",
+      "language": "Hindi",
+      "model": "Config B (recovered)",
+      "n_examples": 300,
+      "rouge1": 0.1568,
+      "rouge2": 0.0284,
+      "rougel": 0.1287,
+      "empty_predictions": 0,
+      "association_label": "REGENERATED_FROM_RECOVERED_CHECKPOINT"
+    },
+    {
+      "split": "Held-out Test",
+      "language": "Bengali",
+      "model": "Pretrained baseline",
+      "n_examples": 300,
+      "rouge1": 0.0175,
+      "rouge2": 0.0012,
+      "rougel": 0.0173,
+      "empty_predictions": 6,
+      "association_label": "UNRESOLVED"
+    },
+    {
+      "split": "Held-out Test",
+      "language": "Bengali",
+      "model": "Original fine-tuned (A)",
+      "n_examples": 300,
+      "rouge1": 0.0228,
+      "rouge2": 0.0026,
+      "rougel": 0.0225,
+      "empty_predictions": 1,
+      "association_label": "UNRESOLVED"
+    },
+    {
+      "split": "Held-out Test",
+      "language": "Bengali",
+      "model": "Config B (recovered)",
+      "n_examples": 300,
+      "rouge1": 0.0641,
+      "rouge2": 0.0133,
+      "rougel": 0.0588,
+      "empty_predictions": 0,
+      "association_label": "REGENERATED_FROM_RECOVERED_CHECKPOINT"
+    }
+  ],
+  "paper_figures": 8,
+  "passed": true
+}

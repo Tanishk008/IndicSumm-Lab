@@ -1,0 +1,26 @@
+{
+  "mt5_splits": {
+    "source": "MSE2_Research_Notebook_REPAIRED_v3 (1).ipynb",
+    "cell_index": 15,
+    "table_index": 0,
+    "precision": "as displayed in saved output"
+  },
+  "mt5_tuning": {
+    "source": "MSE2_Research_Notebook_REPAIRED_v3 (1).ipynb",
+    "cell_index": 22,
+    "table_index": 1,
+    "precision": "as displayed in saved output"
+  },
+  "mt5_results": {
+    "source": "MSE2_Research_Notebook_REPAIRED_v3 (1).ipynb",
+    "cell_index": 61,
+    "table_index": 0,
+    "precision": "as displayed in saved output"
+  },
+  "mt5_quality": {
+    "source": "MSE2_Research_Notebook_REPAIRED_v3 (1).ipynb",
+    "cell_index": 67,
+    "table_index": 0,
+    "precision": "as displayed in saved output"
+  }
+}

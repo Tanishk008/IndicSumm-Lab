@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest==9.2.0
+# Only needed to re-extract or render PDF evidence; not imported at runtime.
+PyMuPDF==2.3

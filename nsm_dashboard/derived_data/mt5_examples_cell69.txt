@@ -1,0 +1,30 @@
+Examples per language: {'Bengali': 16, 'Hindi': 16} (selection reasons: {'largest Config B gain over baseline': 8, 'smallest/negative Config B gain': 8, 'random (seed 42)': 8, 'highest Config B trigram repetition': 7, 'top-up (sorted id)': 1} )
+
+[Hindi | hi::test::060106_rajasthan_rail | largest Config B gain over baseline]
+  REF : भारत के राजस्थान और पाकिस्तान के सिंध प्रांत के बीच रेल सेवा फिर शुरू करने पर दोनों देशों के बीच सहमति हो गई है.
+  BASE: 'बंद'
+  ORIG: 'करने के लिए'
+  B   : 'के बीच एक रेल संपर्क होगा. दोनों देशों के बीच एक रेल संपर्क होगा. दोनों देशों के बीच एक रेल संपर्क होगा. दोनों देशों के बीच एक रेल संपर्क हो'
+  auto(B): repetitive (75% repeated trigrams)
+
+[Hindi | hi::test::india-39447746 | largest Config B gain over baseline]
+  REF : पत्रकार साक्षी जोशी पर आपत्तिजनक टिप्पणी करने के मामले में उत्तर प्रदेश पुलिस ने गुजरात से संदीप उपाध्याय को गिरफ़्तार कर लिया है.
+  BASE: 'जोशी'
+  ORIG: 'जोशी'
+  B   : 'जोशी ने कहा है कि संदीप को गिरफ्तार कर लिया गया है.'
+  auto(B): no automatic flag
+
+[Bengali | be::test::news-50043459 | largest Config B gain over baseline]
+  REF : চলতি বছর অর্থনীতিতে নোবেল পেয়েছেন কলকাতার সন্তান অভিজিৎ বিনায়ক ব্যানার্জি, তাঁর স্ত্রী এসথার ডুফলো এবং মাইকেল ক্রেমার।
+  BASE: 'করা হয়েছে।'
+  ORIG: 'করা হয়েছে।'
+  B   : 'করেছেন। বিবিসি বাংলায় আরও পড়ুন: অর্থনীতিতে নোবেল পেয়েছেন এই তিনজন। বিবিসি বাংলায় আরও পড়ুন: অভিজিৎ বিনায়ক ব্যানার্জি'
+  auto(B): no automatic flag
+
+[Bengali | be::test::160605_chittaggong_sp_wife_killed | largest Config B gain over baseline]
+  REF : চট্টগ্রামে পুলিশ সুপার বাবুল আক্তারের স্ত্রী দুর্বৃত্তদের গুলিতে নিহত হয়েছেন।
+  BASE: 'আক্তার'
+  ORIG: 'আক্তার।'
+  B   : 'আক্তারের স্ত্রী।'
+  auto(B): very short (2 tokens)
+
