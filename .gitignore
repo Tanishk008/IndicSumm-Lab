@@ -26,3 +26,9 @@ nsm_dashboard/docs/server.log
 *.safetensors
 *.ckpt
 *.gguf
+
+# Unpublished manuscript & extracted page previews (kept in private backup only)
+How Well Do Small Open-Weight*.pdf
+nsm_dashboard/docs/paper_extracted.txt
+nsm_dashboard/assets/paper_title_page.png
+nsm_dashboard/docs/paper_figures_contact_sheet.png

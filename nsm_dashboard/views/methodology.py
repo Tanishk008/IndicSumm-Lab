@@ -4,7 +4,7 @@ import mimetypes
 import pandas as pd
 import streamlit as st
 from components import heading, AUTHORS, INSTITUTION, note
-from data_loader import ROOT, APP, paper_path, figure_manifest, FILES
+from data_loader import ROOT, APP, figure_manifest, FILES
 
 TITLE = "How Well Do Small Open-Weight Language Models Summarise Hindi and Bengali News? An Exploratory Study of Gemma-3-Instruct-4B and Qwen3-4B-2507 Using XL-Sum References"
 
@@ -16,13 +16,8 @@ def render(data):
         st.write(AUTHORS)
         st.caption(INSTITUTION + ", Uttar Pradesh, India")
         st.caption("Paper contact: Deepinder Kaur · deepinder.kaur@kiet.edu. Mentor designation is not specified in the supplied paper.")
-        a, b = st.columns([1, 2])
-        pdf = paper_path()
-        if pdf:
-            a.download_button("Download research paper (PDF)", pdf.read_bytes(), pdf.name, "application/pdf", type="primary")
-        else:
-            st.warning("The original research paper PDF is not available at the configured research root.")
-        b.link_button("View original GitHub repository ↗", "https://github.com/SuryankB/researchpaper")
+        st.info("Research manuscript currently unpublished. Full manuscript is restricted pending publication.")
+        st.link_button("View original GitHub repository ↗", "https://github.com/SuryankB/researchpaper")
     tabs = st.tabs(["Study design", "Original figure gallery", "Source provenance"])
     with tabs[0]:
         st.subheader("Research questions")
@@ -68,11 +63,6 @@ def render(data):
         st.write("This is a two-language, single-sample, single-generation study with 400 articles. Different tokenizers and quantization schemes complicate comparisons under a fixed 256-token budget. A single reference cannot represent every valid summary. Original Gemma finish reasons and systematic inference benchmarks are missing.")
         note("No independent human evaluation was conducted. Repository factuality and coverage sheets are preliminary AI-assisted screening, not validated human judgments or ground truth. ROUGE and BERTScore do not establish factual accuracy.")
         st.write("Future work: larger and repeated samples, varied output budgets and prompts, systematic generation diagnostics, and independent human assessment of factual consistency, coverage and readability.")
-        with st.expander("View the paper's first page"):
-            preview = APP / "assets" / "paper_title_page.png"
-            if preview.exists():
-                st.image(str(preview), width="stretch")
-            st.caption("Preserved first-page preview. Download the PDF above to read all 12 pages.")
     with tabs[1]:
         st.subheader("Eight original paper figures")
         st.caption("Original repository PNGs are preferred where they match the paper. Remaining figures are preserved embedded images extracted from the original PDF; no charts are redrawn here.")

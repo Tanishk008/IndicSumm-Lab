@@ -99,10 +99,11 @@ def test_mt5_saved_results_and_provenance():
     assert q.loc["Bengali", "share_with_repeated_trigram"] == .5833
 
 
-def test_paper_and_eight_figure_files():
+def test_eight_figure_files_and_no_public_pdf():
     figures = figure_manifest()
     assert [f["number"] for f in figures] == list(range(1, 9))
     for row in figures:
         assert (ROOT / row["path"]).is_file()
-    pdf = next(ROOT.glob("How Well*.pdf"))
-    assert pdf.read_bytes().startswith(b"%PDF-")
+    assert not list(ROOT.glob("How Well*.pdf"))
+    assert not (APP / "docs" / "paper_extracted.txt").exists()
+    assert not (APP / "assets" / "paper_title_page.png").exists()

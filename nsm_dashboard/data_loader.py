@@ -225,10 +225,6 @@ def load_mt5():
             for name in ("splits", "tuning", "results", "quality")}
 
 
-def paper_path():
-    return next(ROOT.glob("How Well Do Small Open-Weight*.pdf"), None)
-
-
 def figure_manifest():
     path = APP / "derived_data" / "paper_figures.json"
     return json.loads(path.read_text()) if path.exists() else []

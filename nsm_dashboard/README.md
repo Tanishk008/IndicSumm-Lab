@@ -56,7 +56,7 @@ If port 8501 is occupied, use `nsm_dashboard/.venv/bin/python nsm_dashboard/run.
 2. **Summary Explorer**: 400 real articles, Hindi/Bengali selectors, title/ID search, searchable selection, previous/next/random navigation, disagreement and metric-winner filters, complete original/reference/model text, six core metrics, additional ROUGE precision/recall and original Qwen finish reasons. The demonstration button opens the genuine Hindi swimming-record disagreement example.
 3. **Research Analytics**: four tabs covering means/SD/counts, wins/ties and paired bootstrap intervals, whitespace word-count distributions and ratios, and original Qwen finish reasons. All charts support hovers and legend interaction.
 4. **mT5 Fine-Tuning Lab**: separate historical tuning and recovered held-out results, sample distributions, repetition diagnostics, genuine saved examples and an interactive three-way Unicode tokenization demonstration.
-5. **Methodology & Evidence**: full paper identity, methods, prompt source excerpts, limitations, all eight original figures, PDF download and first-page preview, provenance and validation checks.
+5. **Methodology & Evidence**: full paper identity, methods, prompt source excerpts, limitations, all eight original chart figures, provenance and validation checks (full unpublished manuscript PDF and page previews are restricted pending publication).
 
 ## Research integrity
 

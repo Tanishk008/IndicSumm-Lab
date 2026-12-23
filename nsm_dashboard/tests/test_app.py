@@ -79,7 +79,7 @@ def test_analytics_filters_and_all_tabs():
         no_errors(at)
 
 
-def test_tokenizer_and_pdf_downloads():
+def test_tokenizer_and_methodology_downloads():
     at = app()
     at.radio(key="navigation").set_value("mT5 Fine-Tuning Lab").run()
     at.text_area(key="tokenizer_input").set_value("এটি একটি পরীক্ষা। 2026").run()
@@ -89,5 +89,6 @@ def test_tokenizer_and_pdf_downloads():
     no_errors(at)
     at.radio(key="navigation").set_value("Methodology & Evidence").run()
     no_errors(at)
-    assert len(at.get("download_button")) == 10  # paper, eight figures, audit
-    assert len(at.get("image")) == 9  # eight figures and paper preview
+    assert any("unpublished" in x.value.lower() for x in at.info)
+    assert len(at.get("download_button")) == 9  # eight figures, audit (no PDF)
+    assert len(at.get("image")) == 8  # eight figures only (no paper page preview)
